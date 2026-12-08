@@ -24,7 +24,17 @@ There are more in [`examples/`](examples): hello world, variables, loops, lists,
 
 ## Getting started
 
-You'll need Go 1.19 or newer.
+You'll need Go 1.19 or newer and git.
+
+### Quick install
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/NickDeChip/bottlebrush/main/install.sh | sh
+```
+
+This builds Bottlebrush from source and puts `bottlebrush` in `~/.local/bin` (set `BOTTLEBRUSH_INSTALL_DIR` to change that). If that folder isn't on your `PATH`, the script tells you what to add.
+
+### Build it yourself
 
 ```sh
 git clone https://github.com/NickDeChip/bottlebrush.git
