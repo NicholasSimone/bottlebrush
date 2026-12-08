@@ -1,0 +1,18 @@
+// break stops the loop, continue skips to the next round
+
+i := 0
+for true start
+  i = i + 1
+
+  if i % 2 == 0 start
+    continue
+  end
+
+  if i > 9 start
+    break
+  end
+
+  say("odd number: ", i)
+end
+
+say("done at ", i)

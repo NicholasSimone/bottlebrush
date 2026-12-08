@@ -39,7 +39,7 @@ func Test_simpleInt(t *testing.T) {
 	stmt := prog.Statements[0].(*ast.ExpressionStatement)
 	literal := stmt.Expression.(*ast.IntegerLiteral)
 
-	assert.Equal(t, int32(33), literal.Value)
+	assert.Equal(t, int64(33), literal.Value)
 }
 
 func Test_simpleFloat(t *testing.T) {
@@ -55,7 +55,7 @@ func Test_simpleFloat(t *testing.T) {
 	stmt := prog.Statements[0].(*ast.ExpressionStatement)
 	literal := stmt.Expression.(*ast.FloatLiteral)
 
-	assert.Equal(t, float32(33.3), literal.Value)
+	assert.Equal(t, float64(33.3), literal.Value)
 }
 
 func Test_SimpleDeclaration(t *testing.T) {

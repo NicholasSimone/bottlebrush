@@ -28,6 +28,7 @@ func main() {
 	if len(args) == 0 {
 		println(red + "Welcome to the Bottlebrush Exsperience!" + reset)
 		repl.Start(os.Stdin, os.Stdout)
+		return
 	}
 
 	data, err := ioutil.ReadFile(args[0])

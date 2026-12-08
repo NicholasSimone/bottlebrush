@@ -1,0 +1,13 @@
+fruit := ["apple", "banana", "cherry"]
+
+say("First: ", fruit[0])
+
+fruit[1] = "blueberry"
+say("Changed: ", fruit[1])
+
+// Walk through the list with an index
+i := 0
+for i <= 2 start
+  say(i, ": ", fruit[i])
+  i = i + 1
+end

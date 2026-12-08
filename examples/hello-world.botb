@@ -1,5 +1,1 @@
-cake := ["lad"]
-
-cake[0] = "true lad"
-
-say(cake[0])
+say("Hello, World!")

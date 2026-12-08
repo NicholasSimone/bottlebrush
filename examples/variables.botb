@@ -1,0 +1,19 @@
+// := declares a variable, :: declares a constant, = reassigns
+
+name := "Bottlebrush"
+greeting :: "Hello"
+
+say(greeting, ", ", name, "!")
+
+name = "world"
+say(greeting, ", ", name, "!")
+
+// Strings can be joined with +
+say("Number of letters in name: ", len(name))
+say("Shouting: " + "hey" + "!")
+
+// Numbers
+apples := 3.0
+price := 0.5
+say("Total: ", apples * price)
+say("Remainder: ", 17 % 5)

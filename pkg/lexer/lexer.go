@@ -71,6 +71,7 @@ func (l *Lexer) NextToken() token.Token {
 	case '\n':
 		tok = l.newToken(token.NL)
 		l.line++
+		l.col = 0
 	case '(':
 		tok = l.newToken(token.LPAREN)
 	case ')':

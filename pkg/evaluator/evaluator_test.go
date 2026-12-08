@@ -23,7 +23,7 @@ func Test_EvalIntegerLiteral(t *testing.T) {
 
 	evaluated := testEval(input)
 	str := evaluated.(*object.Integer)
-	assert.Equal(t, int32(69), str.Value)
+	assert.Equal(t, int64(69), str.Value)
 }
 
 func Test_EvalFloatLiteral(t *testing.T) {
@@ -31,7 +31,7 @@ func Test_EvalFloatLiteral(t *testing.T) {
 
 	evaluated := testEval(input)
 	str := evaluated.(*object.Float)
-	assert.Equal(t, float32(69.69), str.Value)
+	assert.Equal(t, float64(69.69), str.Value)
 }
 
 func Test_EvalVarStatement(t *testing.T) {

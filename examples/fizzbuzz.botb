@@ -1,0 +1,15 @@
+// The classic: multiples of 3 say Fizz, of 5 say Buzz, of both say FizzBuzz
+
+i := 1
+for i <= 20 start
+  if i % 15 == 0 start
+    say("FizzBuzz")
+  elif i % 3 == 0 start
+    say("Fizz")
+  elif i % 5 == 0 start
+    say("Buzz")
+  else
+    say(i)
+  end
+  i = i + 1
+end
